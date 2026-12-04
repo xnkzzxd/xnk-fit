@@ -122,7 +122,7 @@ File: `content/household.json`. Built by `node tools/build-household.mjs` (the P
 - **Suspect printed values (3, not attached):** margarin ¼ sdt = 5 g (20 g per sdt); sari kedelai 2½ gelas = 185 g (74 g per gelas); jeruk nipis 1¼ gelas = 135 g (108 g per gelas). Two more look odd but are inside the limits and kept as printed: susu kambing ¾ gelas = 185 g; santan peras 1/3 gelas = 40 g.
 - **Estimates ⚠ (18, none weighed):** centong nasi = 100 g (taken equal to the PMK ¾ gelas portion; AP001, AP005, AP017, W_NASI_PUTIH), piring nasi = 200 g (2 centong, same as C-04); tempe goreng 1 potong = 25 g and tahu goreng 1 potong = 50 g (piece size of the raw PMK row; frying loss not measured, tahu likely too high, C-04 uses 30 g); telur dadar 1 butir = 60 g (55 g egg + 5 g oil); ubi kukus 1 biji = 135 g; kecap 1 sdm = 15 g and 1 sdt = 5 g (same as PMK sirup and minyak); yoghurt 1 gelas = 200 g (same as susu); and cooked dishes at the grams used in the meal packages: pepes ikan mas and pepes oncom 1 bungkus = 100 g, ikan patin bakar 1 potong = 120 g, bandeng presto 1 potong = 80 g, gulai ikan 1 mangkok = 150 g (spread ±40 %).
 - **Checker:** every food id exists and the name matches; grams 1–1,000 g and inside a per-unit range kept in the checker (for example sdt 1–8 g, sdm 3–25 g, gelas 40–260 g, liquids at least 150 g per gelas); every PMK measure equals its PMK row as printed; every estimate has ⚠, a method and a spread; `display` starts with the label and shows "±" grams; suspect rows and pork are never attached; counts match. It also lists meal-package foods that still have no measure: 6 (ketimun, tomat, selada, sawi raw; kacang tanah rebus; kacang hijau rebus).
-- **Still open (§8):** weigh centong, piring, mangkok and the cooked dishes (G7); measures for raw salad vegetables and the 37 unattached PMK rows once TKPI rows exist.
+- **Owner decision (2026-12-04, delegated: "you make the decision"):** the 18 flagged estimates ship as they are (centong nasi 100 g, piring nasi 200 g, the fried-piece sizes). They are shown as "perkiraan" with ± and never as measured; nothing is weighed now. A client who knows better corrects the portion in their own food (`own`). G7 is closed on that basis. Still open (§8): measures for raw salad vegetables, the 37 unattached PMK rows once TKPI rows exist, and the 6 meal-package foods without any measure (they show grams only).
 
 ### 4.5 Meal packages (C-11)
 
@@ -163,6 +163,8 @@ File: `content/foods-packaged.json`, checked by `node tools/check-foods-packaged
 - **Halal and allergens are `null`** in both rows: no label or site stated them, so nothing is guessed.
 - **No brand-logo or pack images** are used.
 - **Checked:** the producer sites were read first (Milo, Ultrajaya, Indofood). Milo (`milo.co.id`) returned HTTP 403. The Ultrajaya and Indofood product pages carry no nutrition table, so they gave no values.
+
+**Owner decision (2026-12-04, delegated: "you make the decision"):** C-06 is closed with the 2 rows. A brand number with no producer label or official page is not shipped, because a wrong calorie figure on a named product is worse than none. A client enters a packaged food from the pack's own label as `own` (their numbers, shown as theirs). The product list below stays as a reference for a later label-photo pass; it is not a blocker.
 
 **Failed products (no label or source value found; not filled in).** The "about 80" target is not reached: the rest are listed here so the next session can start from them.
 
